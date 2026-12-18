@@ -1,3 +1,5 @@
+# Nelen & Schuurmans 2026
+
 from typing import Any
 
 from qgis.core import Qgis, QgsApplication

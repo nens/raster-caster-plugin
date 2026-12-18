@@ -4,7 +4,7 @@ Raster Caster changelog
 2.1 (unreleased)
 ----------------
 
-- Nothing changed yet.
+- Documentation changes.
 
 
 2.0 (2026-10-28)
