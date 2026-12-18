@@ -15,7 +15,7 @@ QGIS >= 4.2.2
 
 ## Installation
 - Go to https://github.com/nens/raster-caster-plugin/releases.
-- Under _Assets_ in the most recent release, download the .zip.
+- Under _Assets_ in the most recent release, download the raster_caster_plugin.x.x.zip.
 - Open QGIS 4.2.2 or higher.
 - Go to Plugins > Manage and Install Plugins > Install From ZIP > Browse to the downloaded zip > Install Plugin.
 
